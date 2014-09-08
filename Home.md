@@ -79,7 +79,7 @@ _(feel free to any publications using these datasets to the list below)_
 
 These datasets are brought to do by the OpenWSN project.
 
-![OpenWSN logo](./figures/openwsn_logo.png)
+![OpenWSN logo](https://raw.githubusercontent.com/wiki/openwsn-berkeley/aila/figures/openwsn_logo.png)
 
 Contributors
 
