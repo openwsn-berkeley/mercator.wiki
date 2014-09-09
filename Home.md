@@ -70,7 +70,7 @@ These dataset and associated code is published under the OpenWSN license.
 
 You are welcome to use these datasets in your scientific publication. We do ask that you cite the following paper:
 
-* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Mercator: Dense Wireless Connectivity Datasets for the IoT. in preparation.
+* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Mercator: Dense Wireless Connectivity Datasets for the IoT. In preparation.
 
 ### Publications ###
 
