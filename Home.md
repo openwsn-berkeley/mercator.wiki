@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/wiki/openwsn-berkeley/mercator/figures/mercator.jpg" align="left" style="margin:0px 50px">
 
+_Gerardus Mercator (1512-1594) was a cartographer, philosopher and mathematician. He is best known for his work in cartography. In 1569, he devised a new projection for a nautical chart which had orthogonal lines of longitude, spaced evenly, and lines of latitude spaced so that sailing courses of constant bearing were represented as straight lines (loxodromes). Its projection proved to be one of the most significant advances in the history of cartography; it heralded a new era in the evolution of navigation maps and charts and it is still their basis. He went on to become the leading European globe maker of the age._
+
 **Mercator** is a collection of connectivity datasets gathered on the IoT-LAB sites. These datasets are:
 * **dense in time**, meaning the connectivity is continuously assessed over a long period of time; it allows one to see variation of connectivity over time.
 * **dense in space**, meaning the connectivity is assessed over hundreds of measurements points; it allows one to see how connectivity is affected by the location of transmitter and receivers.
