@@ -4,7 +4,33 @@ This page details the Mercator firmware running on the motes.
 
 TODO
 
-## Packet Format
+## Getting the Firmware
+
+TODO
+
+## Serial Protocol
+
+This page details the serial protocol used for driving the motes.
+
+#### Overview
+
+TODO
+
+#### HDLC encoding
+
+TODO
+
+#### Serial Frame Format
+
+TODO
+
+## Wireless Protocol
+
+#### Overview
+
+TODO
+
+#### Wireless Packet Format
 
 Each transmitted packet has the following format:
 
@@ -14,11 +40,3 @@ Each transmitted packet has the following format:
 
 <-------------------------- length bytes --------------------------->
 ```
-
-## Serial Interaction
-
-TODO
-
-## Building the Firmware
-
-TODO
