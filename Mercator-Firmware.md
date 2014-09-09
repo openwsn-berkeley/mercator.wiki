@@ -1,1 +1,0 @@
-This page details the serial protocol used for driving the motes.
