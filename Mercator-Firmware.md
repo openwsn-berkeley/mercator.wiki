@@ -1,0 +1,76 @@
+This page details the Mercator firmware running on the motes.
+
+## Overview
+
+TODO
+
+## Getting the Firmware
+
+You can download the firmware in the `code/` directory of this repository.
+
+It is part of the standard [OpenWSN](http://www.openwsn.org/) release, to rebuild it:
+
+```
+C:\Users\Thomas\Desktop\openwsn-fw>scons board=wsn430v14 toolchain=mspgcc bsp_mercator
+scons: Reading SConscript files ...
+ ___                 _ _ _  ___  _ _
+| . | ___  ___ ._ _ | | | |/ __>| \ |
+| | || . \/ ._>| ' || | | |\__ \|   |
+`___'|  _/\___.|_|_||__/_/ <___/|_\_|
+     |_|                  openwsn.org
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling firmware\openos\projects\common\01bsp_mercator\01bsp_mercator.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\board.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\bsp_timer.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\debugpins.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\eui64.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\leds.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\radiotimer.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\spi.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\uart.o
+Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\cc2420\radio.o
+Archiving build\wsn430v14_mspgcc\bsp\boards\wsn430v14\libbsp.a
+Indexing  build\wsn430v14_mspgcc\bsp\boards\wsn430v14\libbsp.a
+Linking   firmware\openos\projects\common\01bsp_mercator_prog.exe
+msp430-size firmware\openos\projects\common\01bsp_mercator_prog.exe
+   text    data     bss     dec     hex filename
+   3026      16      42    3084     c0c firmware\openos\projects\common\01bsp_mercator_prog.exe
+msp430-objcopy --output-target=ihex firmware\openos\projects\common\01bsp_mercator_prog.exe firmware\openos\projects\common\01bsp_mercator_prog.ihex
+msp430-objcopy --output-target=binary firmware\openos\projects\common\01bsp_mercator_prog.exe firmware\openos\projects\common\01bsp_mercator_prog.bin
+scons: done building targets.
+```
+The file you can load onto the IoT-LAB testbed is located at `\openwsn-fw\firmware\openos\projects\common\01bsp_mercator_prog.ihex`.
+
+## Serial Protocol
+
+This page details the serial protocol used for driving the motes.
+
+#### Overview
+
+TODO
+
+#### HDLC encoding
+
+TODO
+
+#### Serial Frame Format
+
+TODO
+
+## Wireless Protocol
+
+#### Overview
+
+TODO
+
+#### Wireless Packet Format
+
+Each transmitted packet has the following format:
+
+```
+<sourcemac> <counter> <fillbyte> <fillbyte> <fillbyte> ... <fillbyte>
+    8B         2B         1B         1B         1B             1B
+
+<-------------------------- length bytes --------------------------->
+```
