@@ -1,14 +1,22 @@
-This page details the Mercator firmware running on the motes.
+The same Mercator firmware runs on each mote during an experiment. The PC running the experiment drives each mote through its serial port; the motes also communicate wirelessly.
 
-## Overview
-
-TODO
+```
+     serial  +------+
+        +----| mote |-<
++----+  |    +------+
+|    |--+       .
+| PC |--+       .      wireless
++----+  |       .
+        |    +------+
+        +----| mote |-<
+     serial  +------+
+```
 
 ## Getting the Firmware
 
 You can download the firmware in the `code/` directory of this repository.
 
-It is part of the standard [OpenWSN](http://www.openwsn.org/) release, to rebuild it:
+Alternatively, since it is part of the standard [OpenWSN](http://www.openwsn.org/) release, you can rebuild it:
 
 ```
 C:\Users\Thomas\Desktop\openwsn-fw>scons board=wsn430v14 toolchain=mspgcc bsp_mercator
@@ -40,7 +48,7 @@ msp430-objcopy --output-target=ihex firmware\openos\projects\common\01bsp_mercat
 msp430-objcopy --output-target=binary firmware\openos\projects\common\01bsp_mercator_prog.exe firmware\openos\projects\common\01bsp_mercator_prog.bin
 scons: done building targets.
 ```
-The file you can load onto the IoT-LAB testbed is located at `\openwsn-fw\firmware\openos\projects\common\01bsp_mercator_prog.ihex`.
+The file you can load onto the IoT-LAB testbed is at `\openwsn-fw\firmware\openos\projects\common\01bsp_mercator_prog.ihex`.
 
 ## Serial Protocol
 
