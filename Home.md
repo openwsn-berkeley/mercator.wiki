@@ -1,6 +1,6 @@
-# Aila: Dense Wireless Connectivity Datasets for the IoT
+# Mercator: Dense Wireless Connectivity Datasets for the IoT
 
-**Aila** is a collection of connectivity datasets gathered on the IoT-LAB sites. These datasets are:
+**Mercator** is a collection of connectivity datasets gathered on the IoT-LAB sites. These datasets are:
 * **dense in time**, meaning the connectivity is continuously assessed over a long period of time; it allows one to see variation of connectivity over time.
 * **dense in space**, meaning the connectivity is assessed over hundreds of measurements points; it allows one to see how connectivity is affected by the location of transmitter and receivers.
 * **dense in frequency**, meaning the connectivity is assessed for each of the 16 IEEE802.15.4 frequencies; it allows one to see how connectivity is affected by the communication frequency.
@@ -23,13 +23,13 @@ The repository is organized as follows:
     * `locations/` contains the locations of the motes, grouped by deployment site.
     * `code/` contains the firmware run on the motes, and the scripts to run an experiment.
 * `gh-pages` branch:
-    * source code of the web interface at https://openwsn-berkeley.github.io/aila/.
+    * source code of the web interface at https://openwsn-berkeley.github.io/mercator/.
 
 Navigate into each directory for more detailed information.
 
 ### Web Interface ###
 
-A web interface allows you to navigate the data in the repository, at https://openwsn-berkeley.github.io/aila/. The web interface is based on [d3js](http://d3js.org/), and a published as a set of [GitHub pages](https://pages.github.com/). The source code is of the web interface is in the `gh-pages` branch of this repository.
+A web interface allows you to navigate the data in the repository, at https://openwsn-berkeley.github.io/mercator/. The web interface is based on [d3js](http://d3js.org/), and a published as a set of [GitHub pages](https://pages.github.com/). The source code is of the web interface is in the `gh-pages` branch of this repository.
 
 ### License ###
 
@@ -67,19 +67,19 @@ These dataset and associated code is published under the OpenWSN license.
 
 You are welcome to use these datasets in your scientific publication. We do ask that you cite the following paper:
 
-* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Aila: Dense Wireless Connectivity Datasets for the IoT. in preparation.
+* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Mercator: Dense Wireless Connectivity Datasets for the IoT. in preparation.
 
 ### Publications ###
 
 _(feel free to any publications using these datasets to the list below)_
 
-* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Aila: Dense Wireless Connectivity Datasets for the IoT. in preparation.
+* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Mercator: Dense Wireless Connectivity Datasets for the IoT. in preparation.
 
 ### About ###
 
 These datasets are brought to do by the OpenWSN project.
 
-![OpenWSN logo](https://raw.githubusercontent.com/wiki/openwsn-berkeley/aila/figures/openwsn_logo.png)
+![OpenWSN logo](https://raw.githubusercontent.com/wiki/openwsn-berkeley/mercator/figures/openwsn_logo.png)
 
 Contributors
 
