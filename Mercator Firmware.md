@@ -63,12 +63,24 @@ The Serial protocol is used by the PC to drive the mote, and by the mote to noti
 
 All serial frames are framed using HDLC ([RFC1662](http://tools.ietf.org/html/rfc1662)). The format of an HDLC-framed frame is:
 
-```
-0x7e byte byte byte ... byte crc crc 0x7e
-```
+
+flag |  payload   | crc | flag
+-----|------------|-----|------
+ 1B  | _variable_ |  2B | 1B
 
 #### Serial Frame Format
 
+Each serial frame starts with a type byte, which can have the following value
+
+value | name      | direction | description
+------|-----------|-----------|--------------------
+ 1    | `REQ_ST`  | PC->mote  | what is your state
+ 2    | `REQ_TX`  | mote->PC  | this is my state
+ 3    | `REQ_TX`  | PC->mote  | start transmitting
+ 4    | `REQ_RX`  | PC->mote  | start transmitting
+ 5    | `IND_RX`  | mote->PC  | I received a packet
+
+|||
 TODO
 
 ## Wireless Protocol
