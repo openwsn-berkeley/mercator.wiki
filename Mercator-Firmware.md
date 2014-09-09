@@ -1,16 +1,21 @@
-The same Mercator firmware runs on each mote during an experiment. The PC running the experiment drives each mote through its serial port; the motes also communicate wirelessly.
+The same Mercator firmware runs on each mote during an experiment.
 
 ```
-     serial  +------+
-        +----| mote |-<
-+----+  |    +------+
-|    |--+       .
-| PC |--+       .      wireless
-+----+  |       .
-        |    +------+
-        +----| mote |-<
-     serial  +------+
+       serial  +------+
+          +----| mote |-<
++------+  |    +------+
+|      |--+       .
+|  PC  |          .    wireless
+|      |--+       .
++------+  |    +------+
+          +----| mote |-<
+       serial  +------+
 ```
+
+The PC running the experiment drives each mote through its serial port:
+* The PC can tell a mote to transmit.
+* The PC can tell a mote to listen. The mote then reports all received packets over its 
+serial port.
 
 ## Getting the Firmware
 
@@ -52,15 +57,15 @@ The file you can load onto the IoT-LAB testbed is at `\openwsn-fw\firmware\openo
 
 ## Serial Protocol
 
-This page details the serial protocol used for driving the motes.
-
-#### Overview
-
-TODO
+The Serial protocol is used by the PC to drive the mote, and by the mote to notify the PC when it receives a packet.
 
 #### HDLC encoding
 
-TODO
+All serial frames are framed using HDLC ([RFC1662](http://tools.ietf.org/html/rfc1662)). The format of an HDLC-framed frame is:
+
+```
+0x7e byte byte byte ... byte crc crc 0x7e
+```
 
 #### Serial Frame Format
 
