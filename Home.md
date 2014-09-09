@@ -1,5 +1,7 @@
 # Mercator: Dense Wireless Connectivity Datasets for the IoT
 
+<img src="https://raw.githubusercontent.com/wiki/openwsn-berkeley/mercator/figures/mercator.jpg" align="left" style="margin:0px 50px">
+
 **Mercator** is a collection of connectivity datasets gathered on the IoT-LAB sites. These datasets are:
 * **dense in time**, meaning the connectivity is continuously assessed over a long period of time; it allows one to see variation of connectivity over time.
 * **dense in space**, meaning the connectivity is assessed over hundreds of measurements points; it allows one to see how connectivity is affected by the location of transmitter and receivers.
