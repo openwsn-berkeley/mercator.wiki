@@ -76,7 +76,7 @@ You are welcome to use these datasets in your scientific publication. We do ask 
 
 _(feel free to any publications using these datasets to the list below)_
 
-* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Mercator: Dense Wireless Connectivity Datasets for the IoT. in preparation.
+* Thomas Watteyne, Constanza Pérez García, Diego Dujovne. Mercator: Dense Wireless Connectivity Datasets for the IoT. In preparation.
 
 ### About ###
 
