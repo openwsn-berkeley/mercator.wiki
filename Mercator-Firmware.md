@@ -57,9 +57,9 @@ The file you can load onto the IoT-LAB testbed is at `\openwsn-fw\firmware\openo
 
 ## Serial Protocol
 
-The Serial protocol is used by the PC to drive the mote, and by the mote to notify the PC when it receives a packet.
+The Serial protocol is used by the PC to drive the mote, and by the mote to notify the PC when it receives a packet or when if it done sending.
 
-#### HDLC encoding
+#### Encoding
 
 All serial frames are framed using HDLC ([RFC1662](http://tools.ietf.org/html/rfc1662)). The format of an HDLC-framed frame is:
 
