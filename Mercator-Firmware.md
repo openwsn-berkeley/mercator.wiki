@@ -148,3 +148,9 @@ Where `flags` is a bitmap of the following flags
 | `mac` | `transctr` | `pkctr` | _payload_                                           |
 |-------|------------|---------|-----------------------------------------------------|
 | 8B    | 1B         | 2B      | `txlength`-11 repetitions of the `txfillbyte` byte  |
+
+## LED conventions
+
+* error led on when actively transmitting
+* radio led on when radio on listening/receiving
+* sync led on when in UART ISR
