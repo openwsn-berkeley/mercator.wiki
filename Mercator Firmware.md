@@ -104,6 +104,12 @@ The `status` can take one of the following values:
 | 3     | `ST_TXDONE`  | done transmitting                   |
 | 4     | `ST_RX`      | radio listening or receiving        |
 
+##### Format of a `REQ_IDLE` frame
+
+| `type`          |
+|-----------------|
+| 1B (`REQ_IDLE`) |
+
 ##### Format of a `REQ_TX` frame
 
 | `type`         | `frequency` | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
