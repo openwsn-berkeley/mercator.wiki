@@ -83,27 +83,35 @@ value | name      | direction | description
 
 ##### Format of a `REQ_ST` frame
 
-type           |
+`type`         |
 ---------------|
  1B (`REQ_ST`) |
 
 ##### Format of a `RESP_ST` frame
 
-type           | status | numnotifications
----------------|--------|------------------
- 1B (`REQ_ST`) | 1B     | 2B
+`type`          | `status` | `numnotifications`
+----------------|----------|--------------------
+ 1B (`RESP_ST`) | 1B       | 2B
+
+The `status` can take one of the following values:
+
+value | name      | description
+------|-----------|-------------------------------------
+ 1    | `ST_TX`   | actively busy transmitting
+ 2    | `ST_IDLE` | radio off (after transmission done)
+ 3    | `ST_RX`   | radio listening or receiving
 
 ##### Format of a `REQ_TX` frame
 
-type           |
+`type`         |
 ---------------|
- 1B (`REQ_ST`) |
+ 1B (`REQ_TX`) |
 
 ##### Format of a `REQ_RX` frame
 
-type           |
+`type`         |
 ---------------|
- 1B (`REQ_ST`) |
+ 1B (`REQ_RX`) |
 
 ##### Format of a `IND_RX` frame
 
