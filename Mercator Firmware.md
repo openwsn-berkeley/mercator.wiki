@@ -73,13 +73,14 @@ All multi-byte fields are encoded **big-endian**.
 
 Each serial frame starts with a `type` byte, which can have the following value
 
-value | name      | direction | description
-------|-----------|-----------|--------------------
- 1    | `REQ_ST`  | PC->mote  | what is your state
- 2    | `RESP_ST` | mote->PC  | this is my state
- 3    | `REQ_TX`  | PC->mote  | start transmitting
- 4    | `REQ_RX`  | PC->mote  | start transmitting
- 5    | `IND_RX`  | mote->PC  | I received a packet
+value | name         | direction | description
+------|--------------|-----------|--------------------
+ 1    | `REQ_ST`     | PC->mote  | what is your state
+ 2    | `RESP_ST`    | mote->PC  | this is my state
+ 3    | `REQ_TX`     | PC->mote  | start transmitting
+ 4    | `REQ_RX`     | PC->mote  | start transmitting
+ 5    | `IND_RX`     | mote->PC  | I received a packet
+ 6    | `IND_TXDONE` | mote->PC  | I am done transmitting packets
 
 ##### Format of a `REQ_ST` frame
 
@@ -103,9 +104,9 @@ value | name      | description
 
 ##### Format of a `REQ_TX` frame
 
-`type`         |
----------------|
- 1B (`REQ_TX`) |
+`type`         | `txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
+---------------|-----------|-----------|------------|--------------|
+ 1B (`REQ_TX`) | 2B        |  2B       | 1B         | 1B           |
 
 ##### Format of a `REQ_RX` frame
 
@@ -117,7 +118,13 @@ value | name      | description
 
 type           |
 ---------------|
- 1B (`REQ_ST`) |
+ 1B (`IND_RX`) |
+
+##### Format of a `IND_TXDONE` frame
+
+type               |
+-------------------|
+ 1B (`IND_TXDONE`) |
 
 ## Wireless Protocol
 
