@@ -141,19 +141,8 @@ Where `flags` is a bitmap of the following flags
 | 0        | `FLG_CRC`  | set iff the CRC passes             |
 | 1        | `FLG_MINE` | set iff this is an expected packet |
 
-## Wireless Protocol
+## Wireless Packet Format
 
-#### Overview
-
-TODO
-
-#### Wireless Packet Format
-
-Each transmitted packet has the following format:
-
-```
-<sourcemac> <counter> <fillbyte> <fillbyte> <fillbyte> ... <fillbyte>
-    8B         2B         1B         1B         1B             1B
-
-<-------------------------- length bytes --------------------------->
-```
+| `mac` | `transctr` | `pkctr` | _payload_                                           |
+|-------|------------|---------|-----------------------------------------------------|
+| 8B    | 1B         | 2B      | `txlength`-11 repetitions of the `txfillbyte` byte  |
