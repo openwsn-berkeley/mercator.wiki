@@ -104,15 +104,15 @@ value | name      | description
 
 ##### Format of a `REQ_TX` frame
 
-`type`         | `txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
----------------|-----------|-----------|------------|--------------|
- 1B (`REQ_TX`) | 2B        |  2B       | 1B         | 1B           |
+`type`         | `frequency` | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
+---------------|-------------|------------|----------|-----------|------------|--------------|
+ 1B (`REQ_TX`) | 1B          | 1B         | 2B       |  2B       | 1B         | 1B           |
 
 ##### Format of a `REQ_RX` frame
 
-`type`         |
----------------|
- 1B (`REQ_RX`) |
+| `type`         | `frequency` | `srcmac` | `transctr` | `txlength` | `txfillbyte` |
+|----------------|-------------|----------|------------|------------|--------------|
+|  1B (`REQ_RX`) | 1B          | 8B       | 1B         |  1B        | 1B           |
 
 ##### Format of a `IND_RX` frame
 
