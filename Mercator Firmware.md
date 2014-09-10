@@ -63,14 +63,15 @@ The Serial protocol is used by the PC to drive the mote, and by the mote to noti
 
 All serial frames are framed using HDLC ([RFC1662](http://tools.ietf.org/html/rfc1662)). The format of an HDLC-framed frame is:
 
-
 flag |  payload   | crc | flag
 -----|------------|-----|------
  1B  | _variable_ |  2B | 1B
 
+All multi-byte fields are encoded **big-endian**.
+
 #### Serial Frame Format
 
-Each serial frame starts with a type byte, which can have the following value
+Each serial frame starts with a `type` byte, which can have the following value
 
 value | name      | direction | description
 ------|-----------|-----------|--------------------
@@ -80,31 +81,31 @@ value | name      | direction | description
  4    | `REQ_RX`  | PC->mote  | start transmitting
  5    | `IND_RX`  | mote->PC  | I received a packet
 
-##### For of a `REQ_ST` frame
+##### Format of a `REQ_ST` frame
 
 type           |
 ---------------|
  1B (`REQ_ST`) |
 
-##### For of a `RESP_ST` frame
+##### Format of a `RESP_ST` frame
+
+type           | status | numnotifications
+---------------|--------|------------------
+ 1B (`REQ_ST`) | 1B     | 2B
+
+##### Format of a `REQ_TX` frame
 
 type           |
 ---------------|
  1B (`REQ_ST`) |
 
-##### For of a `REQ_TX` frame
+##### Format of a `REQ_RX` frame
 
 type           |
 ---------------|
  1B (`REQ_ST`) |
 
-##### For of a `REQ_RX` frame
-
-type           |
----------------|
- 1B (`REQ_ST`) |
-
-##### For of a `IND_RX` frame
+##### Format of a `IND_RX` frame
 
 type           |
 ---------------|
