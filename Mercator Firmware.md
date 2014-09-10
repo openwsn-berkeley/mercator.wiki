@@ -122,9 +122,16 @@ The `status` can take one of the following values:
 
 ##### Format of a `IND_RX` frame
 
-| `type`        |
-|---------------|
-| 1B (`IND_RX`) |
+| `type`        | `length` | `rssi` | `flags` | `pkctr` |
+|---------------|----------|--------|---------|---------|
+| 1B (`IND_RX`) | 1B       | 1B     | 1B      | 1B      | 
+
+Where `flags` is a bitmap of the following flags
+
+| position | name       | decription                         |
+|----------|------------|------------------------------------|
+| 0        | `FLG_CRC`  | set iff the CRC passes             |
+| 1        | `FLG_MINE` | set iff this is an expected packet |
 
 ## Wireless Protocol
 
