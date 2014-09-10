@@ -77,6 +77,7 @@ Each serial frame starts with a `type` byte, which can have the following value
 |-------|--------------|-----------|--------------------------------|
 | 1     | `REQ_ST`     | PC->mote  | what is your state             |
 | 2     | `RESP_ST`    | mote->PC  | this is my state               |
+| 3     | `REQ_IDLE`   | PC->mote  | switch off radio               |
 | 3     | `REQ_TX`     | PC->mote  | start transmitting             |
 | 4     | `IND_TXDONE` | mote->PC  | I am done transmitting packets |
 | 5     | `REQ_RX`     | PC->mote  | start receiving                |
@@ -96,11 +97,12 @@ Each serial frame starts with a `type` byte, which can have the following value
 
 The `status` can take one of the following values:
 
-| value | name      | description                         |
-|-------|-----------|-------------------------------------|
-| 1     | `ST_TX`   | actively busy transmitting          |
-| 2     | `ST_IDLE` | radio off (after transmission done) |
-| 3     | `ST_RX`   | radio listening or receiving        |
+| value | name         | description                         |
+|-------|--------------|-------------------------------------|
+| 1     | `ST_IDLE`    | radio off                           |
+| 2     | `ST_TX`      | actively busy transmitting          |
+| 3     | `ST_TXDONE`  | done transmitting                   |
+| 4     | `ST_RX`      | radio listening or receiving        |
 
 ##### Format of a `REQ_TX` frame
 
