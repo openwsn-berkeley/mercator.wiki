@@ -75,13 +75,40 @@ Each serial frame starts with a type byte, which can have the following value
 value | name      | direction | description
 ------|-----------|-----------|--------------------
  1    | `REQ_ST`  | PC->mote  | what is your state
- 2    | `REQ_TX`  | mote->PC  | this is my state
+ 2    | `RESP_ST` | mote->PC  | this is my state
  3    | `REQ_TX`  | PC->mote  | start transmitting
  4    | `REQ_RX`  | PC->mote  | start transmitting
  5    | `IND_RX`  | mote->PC  | I received a packet
 
-|||
-TODO
+##### For of a `REQ_ST` frame
+
+type           |
+---------------|
+ 1B (`REQ_ST`) |
+
+##### For of a `RESP_ST` frame
+
+type           |
+---------------|
+ 1B (`REQ_ST`) |
+
+##### For of a `REQ_TX` frame
+
+type           |
+---------------|
+ 1B (`REQ_ST`) |
+
+##### For of a `REQ_RX` frame
+
+type           |
+---------------|
+ 1B (`REQ_ST`) |
+
+##### For of a `IND_RX` frame
+
+type           |
+---------------|
+ 1B (`REQ_ST`) |
 
 ## Wireless Protocol
 
