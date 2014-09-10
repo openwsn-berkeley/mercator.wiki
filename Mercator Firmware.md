@@ -104,6 +104,8 @@ The `status` can take one of the following values:
 | 3     | `ST_TXDONE`  | done transmitting                   |
 | 4     | `ST_RX`      | radio listening or receiving        |
 
+`numnotifications` is a counter which indicates how many `IND_TXDONE` and `IND_RX` were sent by the mote. This counter is reset when the mote receives a `REQ_TX` or `REQ_RX` request.
+
 ##### Format of a `REQ_IDLE` frame
 
 | `type`          |
