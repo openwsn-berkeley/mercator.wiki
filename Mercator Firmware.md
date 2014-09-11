@@ -134,7 +134,7 @@ The `status` can take one of the following values:
 
 | `type`             | `length` | `rssi` | `flags` | `pkctr` |
 |--------------------|----------|--------|---------|---------|
-| 1B (`TYPE_IND_RX`) | 1B       | 1B     | 1B      | 1B      | 
+| 1B (`TYPE_IND_RX`) | 1B       | 1B     | 1B      | 2B      | 
 
 Where `flags` is a bitmap of the following flags
 
