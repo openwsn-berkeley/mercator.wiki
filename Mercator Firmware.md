@@ -114,9 +114,9 @@ The `status` can take one of the following values:
 
 ##### Format of a `REQ_TX` frame
 
-| `type`         | `frequency` | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
-|----------------|-------------|------------|----------|-----------|------------|--------------|
-| 1B (`REQ_TX`)  | 1B          | 1B         | 2B       |  2B       | 1B         | 1B           |
+| `type`         | `frequency` | `txpower`     | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
+|----------------|-------------|---------------|------------|----------|-----------|------------|--------------|
+| 1B (`REQ_TX`)  | 1B          | 1B _(signed)_ | 1B         | 2B       |  2B       | 1B         | 1B           |
 
 ##### Format of a `IND_TXDONE` frame
 
