@@ -73,27 +73,27 @@ All multi-byte fields are encoded **big-endian**.
 
 Each serial frame starts with a `type` byte, which can have the following value
 
-| value | name         | direction | description                    |
-|-------|--------------|-----------|--------------------------------|
-| 1     | `REQ_ST`     | PC->mote  | what is your state             |
-| 2     | `RESP_ST`    | mote->PC  | this is my state               |
-| 3     | `REQ_IDLE`   | PC->mote  | switch off radio               |
-| 3     | `REQ_TX`     | PC->mote  | start transmitting             |
-| 4     | `IND_TXDONE` | mote->PC  | I am done transmitting packets |
-| 5     | `REQ_RX`     | PC->mote  | start receiving                |
-| 6     | `IND_RX`     | mote->PC  | I received a packet            |
+| value | name              | direction | description                    |
+|-------|-------------------|-----------|--------------------------------|
+| 1     | `TYPE_REQ_ST`     | PC->mote  | what is your state             |
+| 2     | `TYPE_RESP_ST`    | mote->PC  | this is my state               |
+| 3     | `TYPE_REQ_IDLE`   | PC->mote  | switch off radio               |
+| 3     | `TYPE_REQ_TX`     | PC->mote  | start transmitting             |
+| 4     | `TYPE_IND_TXDONE` | mote->PC  | I am done transmitting packets |
+| 5     | `TYPE_REQ_RX`     | PC->mote  | start receiving                |
+| 6     | `TYPE_IND_RX`     | mote->PC  | I received a packet            |
 
-##### Format of a `REQ_ST` frame
+##### Format of a `TYPE_REQ_ST` frame
 
-| `type`        |
-|---------------|
-| 1B (`REQ_ST`) |
+| `type`             |
+|--------------------|
+| 1B (`TYPE_REQ_ST`) |
 
-##### Format of a `RESP_ST` frame
+##### Format of a `TYPE_RESP_ST` frame
 
-| `type`         | `status` | `numnotifications` |
-|----------------|----------|--------------------|
-| 1B (`RESP_ST`) | 1B       | 2B                 |
+| `type`              | `status` | `numnotifications` |
+|---------------------|----------|--------------------|
+| 1B (`TYPE_RESP_ST`) | 1B       | 2B                 |
 
 The `status` can take one of the following values:
 
@@ -104,37 +104,37 @@ The `status` can take one of the following values:
 | 3     | `ST_TXDONE`  | done transmitting                   |
 | 4     | `ST_RX`      | radio listening or receiving        |
 
-`numnotifications` is a counter which indicates how many `IND_TXDONE` and `IND_RX` were sent by the mote. This counter is reset when the mote receives a `REQ_TX` or `REQ_RX` request.
+`numnotifications` is a counter which indicates how many `TYPE_IND_TXDONE` and `TYPE_IND_RX` were sent by the mote. This counter is reset when the mote receives a `TYPE_REQ_TX` or `TYPE_REQ_RX` request.
 
-##### Format of a `REQ_IDLE` frame
+##### Format of a `TYPE_REQ_IDLE` frame
 
-| `type`          |
-|-----------------|
-| 1B (`REQ_IDLE`) |
+| `type`               |
+|----------------------|
+| 1B (`TYPE_REQ_IDLE`) |
 
-##### Format of a `REQ_TX` frame
+##### Format of a `TYPE_REQ_TX` frame
 
-| `type`         | `frequency` | `txpower`     | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
-|----------------|-------------|---------------|------------|----------|-----------|------------|--------------|
-| 1B (`REQ_TX`)  | 1B          | 1B _(signed)_ | 1B         | 2B       |  2B       | 1B         | 1B           |
+| `type`              | `frequency` | `txpower`     | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
+|---------------------|-------------|---------------|------------|----------|-----------|------------|--------------|
+| 1B (`TYPE_REQ_TX`)  | 1B          | 1B _(signed)_ | 1B         | 2B       |  2B       | 1B         | 1B           |
 
-##### Format of a `IND_TXDONE` frame
+##### Format of a `TYPE_IND_TXDONE` frame
 
-| type              |
-|-------------------|
-| 1B (`IND_TXDONE`) |
+| type                   |
+|------------------------|
+| 1B (`TYPE_IND_TXDONE`) |
 
-##### Format of a `REQ_RX` frame
+##### Format of a `TYPE_REQ_RX` frame
 
-| `type`         | `frequency` | `srcmac` | `transctr` | `txlength` | `txfillbyte` |
-|----------------|-------------|----------|------------|------------|--------------|
-| 1B (`REQ_RX`)  | 1B          | 8B       | 1B         |  1B        | 1B           |
+| `type`              | `frequency` | `srcmac` | `transctr` | `txlength` | `txfillbyte` |
+|---------------------|-------------|----------|------------|------------|--------------|
+| 1B (`TYPE_REQ_RX`)  | 1B          | 8B       | 1B         |  1B        | 1B           |
 
-##### Format of a `IND_RX` frame
+##### Format of a `TYPE_IND_RX` frame
 
-| `type`        | `length` | `rssi` | `flags` | `pkctr` |
-|---------------|----------|--------|---------|---------|
-| 1B (`IND_RX`) | 1B       | 1B     | 1B      | 1B      | 
+| `type`             | `length` | `rssi` | `flags` | `pkctr` |
+|--------------------|----------|--------|---------|---------|
+| 1B (`TYPE_IND_RX`) | 1B       | 1B     | 1B      | 1B      | 
 
 Where `flags` is a bitmap of the following flags
 
