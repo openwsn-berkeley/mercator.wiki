@@ -78,10 +78,10 @@ Each serial frame starts with a `type` byte, which can have the following value
 | 1     | `TYPE_REQ_ST`     | PC->mote  | what is your state             |
 | 2     | `TYPE_RESP_ST`    | mote->PC  | this is my state               |
 | 3     | `TYPE_REQ_IDLE`   | PC->mote  | switch off radio               |
-| 3     | `TYPE_REQ_TX`     | PC->mote  | start transmitting             |
-| 4     | `TYPE_IND_TXDONE` | mote->PC  | I am done transmitting packets |
-| 5     | `TYPE_REQ_RX`     | PC->mote  | start receiving                |
-| 6     | `TYPE_IND_RX`     | mote->PC  | I received a packet            |
+| 4     | `TYPE_REQ_TX`     | PC->mote  | start transmitting             |
+| 5     | `TYPE_IND_TXDONE` | mote->PC  | I am done transmitting packets |
+| 6     | `TYPE_REQ_RX`     | PC->mote  | start receiving                |
+| 7     | `TYPE_IND_RX`     | mote->PC  | I received a packet            |
 
 ##### Format of a `TYPE_REQ_ST` frame
 
