@@ -24,16 +24,73 @@ You can download the firmware in the `code/` directory of this repository.
 Alternatively, since it is part of the standard [OpenWSN](http://www.openwsn.org/) release, you can rebuild it:
 
 ```
-C:\Users\Thomas\Desktop\openwsn-fw>scons board=wsn430v14 toolchain=mspgcc bsp_mercator
+C:\Users\Thomas\Desktop\openwsn-fw>scons board=wsn430v14 toolchain=mspgcc oos_mercator
 scons: Reading SConscript files ...
+
  ___                 _ _ _  ___  _ _
 | . | ___  ___ ._ _ | | | |/ __>| \ |
 | | || . \/ ._>| ' || | | |\__ \|   |
 `___'|  _/\___.|_|_||__/_/ <___/|_\_|
      |_|                  openwsn.org
+
 scons: done reading SConscript files.
 scons: Building targets ...
-Compiling firmware\openos\projects\common\01bsp_mercator\01bsp_mercator.o
+Compiling firmware\openos\projects\common\03oos_mercator\03oos_mercator.o
+Compiling build\wsn430v14_mspgcc\openwsn\openwsn.o
+Compiling build\wsn430v14_mspgcc\openwsn\02a-MAClow\topology.o
+Compiling build\wsn430v14_mspgcc\openwsn\02a-MAClow\IEEE802154.o
+Compiling build\wsn430v14_mspgcc\openwsn\02a-MAClow\IEEE802154E.o
+Compiling build\wsn430v14_mspgcc\openwsn\02a-MAClow\adaptive_sync.o
+Compiling build\wsn430v14_mspgcc\openwsn\02b-MAChigh\neighbors.o
+Compiling build\wsn430v14_mspgcc\openwsn\02b-MAChigh\otf.o
+Compiling build\wsn430v14_mspgcc\openwsn\02b-MAChigh\processIE.o
+Compiling build\wsn430v14_mspgcc\openwsn\02b-MAChigh\schedule.o
+Compiling build\wsn430v14_mspgcc\openwsn\02b-MAChigh\sixtop.o
+Compiling build\wsn430v14_mspgcc\openwsn\03a-IPHC\iphc.o
+Compiling build\wsn430v14_mspgcc\openwsn\03a-IPHC\openbridge.o
+Compiling build\wsn430v14_mspgcc\openwsn\03b-IPv6\forwarding.o
+Compiling build\wsn430v14_mspgcc\openwsn\03b-IPv6\icmpv6.o
+Compiling build\wsn430v14_mspgcc\openwsn\03b-IPv6\icmpv6echo.o
+Compiling build\wsn430v14_mspgcc\openwsn\03b-IPv6\icmpv6rpl.o
+Compiling build\wsn430v14_mspgcc\openwsn\04-TRAN\opencoap.o
+Compiling build\wsn430v14_mspgcc\openwsn\04-TRAN\opentcp.o
+Compiling build\wsn430v14_mspgcc\openwsn\04-TRAN\openudp.o
+Compiling build\wsn430v14_mspgcc\openwsn\04-TRAN\rsvp.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\layerdebug\layerdebug.o
+build\wsn430v14_mspgcc\openwsn\07-App\layerdebug\layerdebug.c:57:6: warning: function declaration isn't a prototype [-Ws
+trict-prototypes]
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\r6t\r6t.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\ohlone\ohlone.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\ohlone\ohlone_webpages.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\rex\rex.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\rinfo\rinfo.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\rrt\rrt.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\rleds\rleds.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\rreg\rreg.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\rwellknown\rwellknown.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\tcpecho\tcpecho.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\tcpinject\tcpinject.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\tcpprint\tcpprint.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\udpecho\udpecho.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\udpinject\udpinject.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\udpprint\udpprint.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\udprand\udprand.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\udplatency\udplatency.o
+Compiling build\wsn430v14_mspgcc\openwsn\07-App\udpstorm\udpstorm.o
+Compiling build\wsn430v14_mspgcc\openwsn\cross-layers\idmanager.o
+Compiling build\wsn430v14_mspgcc\openwsn\cross-layers\openqueue.o
+Compiling build\wsn430v14_mspgcc\openwsn\cross-layers\openrandom.o
+Compiling build\wsn430v14_mspgcc\openwsn\cross-layers\packetfunctions.o
+Archiving build\wsn430v14_mspgcc\openwsn\libopenstack.a
+Indexing  build\wsn430v14_mspgcc\openwsn\libopenstack.a
+Compiling build\wsn430v14_mspgcc\kernel\openos\scheduler.o
+Archiving build\wsn430v14_mspgcc\kernel\openos\libopenos.a
+Indexing  build\wsn430v14_mspgcc\kernel\openos\libopenos.a
+Compiling build\wsn430v14_mspgcc\drivers\common\openhdlc.o
+Compiling build\wsn430v14_mspgcc\drivers\common\openserial.o
+Compiling build\wsn430v14_mspgcc\drivers\common\opentimers.o
+Archiving build\wsn430v14_mspgcc\drivers\libdrivers.a
+Indexing  build\wsn430v14_mspgcc\drivers\libdrivers.a
 Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\board.o
 Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\bsp_timer.o
 Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\debugpins.o
@@ -45,12 +102,14 @@ Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\uart.o
 Compiling build\wsn430v14_mspgcc\bsp\boards\wsn430v14\cc2420\radio.o
 Archiving build\wsn430v14_mspgcc\bsp\boards\wsn430v14\libbsp.a
 Indexing  build\wsn430v14_mspgcc\bsp\boards\wsn430v14\libbsp.a
-Linking   firmware\openos\projects\common\01bsp_mercator_prog.exe
-msp430-size firmware\openos\projects\common\01bsp_mercator_prog.exe
+Linking   firmware\openos\projects\common\03oos_mercator_prog.exe
+msp430-size firmware\openos\projects\common\03oos_mercator_prog.exe
    text    data     bss     dec     hex filename
-   3026      16      42    3084     c0c firmware\openos\projects\common\01bsp_mercator_prog.exe
-msp430-objcopy --output-target=ihex firmware\openos\projects\common\01bsp_mercator_prog.exe firmware\openos\projects\common\01bsp_mercator_prog.ihex
-msp430-objcopy --output-target=binary firmware\openos\projects\common\01bsp_mercator_prog.exe firmware\openos\projects\common\01bsp_mercator_prog.bin
+   5508       0     616    6124    17ec firmware\openos\projects\common\03oos_mercator_prog.exe
+msp430-objcopy --output-target=ihex firmware\openos\projects\common\03oos_mercator_prog.exe firmware\openos\projects\com
+mon\03oos_mercator_prog.ihex
+msp430-objcopy --output-target=binary firmware\openos\projects\common\03oos_mercator_prog.exe firmware\openos\projects\c
+ommon\03oos_mercator_prog.bin
 scons: done building targets.
 ```
 The file you can load onto the IoT-LAB testbed is at `\openwsn-fw\firmware\openos\projects\common\01bsp_mercator_prog.ihex`.
