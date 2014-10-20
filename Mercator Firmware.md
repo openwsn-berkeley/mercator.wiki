@@ -150,9 +150,9 @@ Each serial frame starts with a `type` byte, which can have the following value
 
 ##### Format of a `TYPE_RESP_ST` frame
 
-| `type`              | `status` | `numnotifications` |
-|---------------------|----------|--------------------|
-| 1B (`TYPE_RESP_ST`) | 1B       | 2B                 |
+| `type`              | `status` | `numnotifications` | `mac` |
+|---------------------|----------|--------------------|-------|
+| 1B (`TYPE_RESP_ST`) | 1B       | 2B                 | 8B    |
 
 The `status` can take one of the following values:
 
