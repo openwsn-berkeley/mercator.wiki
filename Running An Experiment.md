@@ -15,7 +15,7 @@ TODO
 
 # Running an Experiment
 
-Go into mercator folder `cd mercator/software/bin/` and execute `python automatize.py`, this script will create an experiment from experiment.json inside experiment folder and it'll set the last mote as TX mote and the rest as RX motes.
+Go into mercator folder `cd mercator/software/bin/` and execute `python automatize.py`, this script will create an experiment from `experiment.json` inside the `experiment/` folder. It will configure the last mote as the transmitter, the others as receivers.
 
 # Committing Results
 
