@@ -19,7 +19,7 @@ This page details how to run an experiment on the IoT-LAB platform, and store th
 Go into mercator folder and execute the script
 
     cd mercator/code/software/app/
-    python mercatorRunExperiment.py -t grenoble
+    python mercatorRunExperiment.py grenoble
 
 This script will start a new experiment in the grenoble testbed with the nodes listed in:
 
