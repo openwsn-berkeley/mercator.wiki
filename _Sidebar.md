@@ -3,3 +3,9 @@
 Firmware:
 * [Description](https://github.com/openwsn-berkeley/mercator/wiki/Mercator-Firmware)
 * [Build the firmware](https://github.com/openwsn-berkeley/mercator/wiki/How-to-build-the-firmware)
+
+Software:
+* TODO
+
+Experiment:
+* [Run an experiment](https://github.com/openwsn-berkeley/mercator/wiki/Running-An-Experiment-with-the-IoT-lab)
