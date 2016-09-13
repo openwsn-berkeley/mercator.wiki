@@ -8,4 +8,4 @@ Software:
 * TODO
 
 Experiment:
-* [Run an experiment](https://github.com/openwsn-berkeley/mercator/wiki/Running-An-Experiment-with-the-IoT-lab)
+* [Run an experiment with IoT-lab](https://github.com/openwsn-berkeley/mercator/wiki/Running-An-Experiment-with-the-IoT-lab)
