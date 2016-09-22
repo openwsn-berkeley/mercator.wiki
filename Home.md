@@ -89,3 +89,5 @@ Contributors
 * [Thomas Watteyne](http://www.thomaswatteyne.com/)
 * Constanza Perez Garcia
 * Diego Dujovne
+* Manuel Alba
+* [Keoma Brun](http://kbl.netlib.re)
