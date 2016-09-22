@@ -5,6 +5,7 @@ Firmware:
 * [Build the firmware](https://github.com/openwsn-berkeley/mercator/wiki/How-to-build-the-firmware)
 
 Software:
+* [MercatorCLI] https://github.com/openwsn-berkeley/mercator/wiki/MercatorCli
 * TODO
 
 Experiment:
