@@ -6,10 +6,16 @@ python mercatorCli.py
 ```
 
 ## Connect to the mote:
+You must first connect to the mote to run the tx, rx, st, l, and id commands.
 ```
 > c <serialport>
 ```
 Where <serialport> is the mote serial port (/dev/ttyUSB1, COM1 ...)
+
+## List the connection motes:
+```
+> c <serialport>
+```
 
 ## Tell the mote to start the transmission process:
 ```
