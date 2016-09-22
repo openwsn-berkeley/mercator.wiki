@@ -30,6 +30,6 @@ Where <serialport> is the mote serial port (/dev/ttyUSB1, COM1 ...)
 ```
 > st <serialport>
 ```
-You should obtain something like:
-```{'status': 3, 'type': 2, 'mac': (5, 67, 50, 255, 2, 218, 19, 97), 'numnotifications': 1}```
+You should obtain something like:  
+```{'status': 3, 'type': 2, 'mac': (5, 67, 50, 255, 2, 218, 19, 97), 'numnotifications': 1}```  
 Refer to [the firmware](https://github.com/openwsn-berkeley/openwsn-fw/blob/develop/projects/common/03oos_mercator/03oos_mercator.c) for the status code.
