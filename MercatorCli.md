@@ -23,7 +23,7 @@ Where <serialport> is the mote serial port (/dev/ttyUSB1, COM1 ...)
 
 ## Tell the mote to go in idle state:
 ```
-> rx <serialport>
+> id <serialport>
 ```
 
 ## Get the mote current status:
