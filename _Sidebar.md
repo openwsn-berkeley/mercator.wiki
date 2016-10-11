@@ -6,7 +6,7 @@ Firmware:
 
 Software:
 * [MercatorCLI](https://github.com/openwsn-berkeley/mercator/wiki/MercatorCli)
-* TODO
+* [MercatorRunExperiment](https://github.com/openwsn-berkeley/mercator/wiki/MercatorRunExperiment)
 
 Experiment:
 * [Run an experiment with IoT-lab](https://github.com/openwsn-berkeley/mercator/wiki/Running-An-Experiment-with-the-IoT-lab)
