@@ -8,7 +8,7 @@ Go to the ``locations/`` directory and run:
 ```
 python update_locations.py
 ```
-It will generate a JSON file like with this format:
+It will generate a JSON file like (locations.json) with the following format:
 ```json
 [
   {
