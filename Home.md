@@ -27,7 +27,7 @@ The repository is organized as follows:
 
 * `master` branch
     * `datasets/` contains the datasets, grouped by experiment.
-    * `locations/` contains the locations of the motes, grouped by deployment site.
+    * `metas/` contains the additional information of the motes (i.e location, availability), grouped by deployment site.
     * `code/` contains the firmware run on the motes, and the scripts to run an experiment.
 * `gh-pages` branch:
     * source code of the web interface at https://openwsn-berkeley.github.io/mercator/.
