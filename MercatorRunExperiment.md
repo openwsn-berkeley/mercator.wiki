@@ -2,16 +2,16 @@ The [MercatorRunExperiment application](https://github.com/openwsn-berkeley/merc
 
 ## Run the application
 ```
-python mercatorRunExperiment.py <SITENAME>
+python mercatorRunExperiment.py <SITENAME> <FIRMWARE>
 ```
 Exemple:
 
 ```
-python mercatorRunExperiment.py grenoble
+python mercatorRunExperiment.py grenoble 03oos_mercator_iot-lab_M3.elf
 ```
 
-The application uses the file corresponding to the given testbed name located in the `testbeds/` folder.
-Each testbed configuration file contains the nodes name and the associated firmware.
+The application uses the file corresponding to the given testbed name located in the `metas/states.json` file.
+Each testbed configuration file contains the nodes names.
 
 ## Options
 
