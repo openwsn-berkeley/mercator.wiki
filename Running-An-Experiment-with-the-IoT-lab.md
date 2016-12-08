@@ -20,11 +20,16 @@ Note:You should first ssh to the site before doing the following. We are working
 
 Go into [app folder](https://github.com/openwsn-berkeley/mercator/tree/master/code/software/app) and execute the script:
 
-    python mercatorRunExperiment.py grenoble
+    python mercatorRunExperiment.py grenoble firmware_name
+
+By default the duration is 10min. You can change that by using the parameter `-d` (in min):
+
+    "python mercatorRunExperiment.py grenoble firmware_name -d 60"
+
 
 This script will start a new experiment in the grenoble testbed with the nodes listed in:
 
-    `/mercator/software/app/testbeds/grenoble.json`
+    `/mercator/metas/states.json`
 
 # Committing Results
 
