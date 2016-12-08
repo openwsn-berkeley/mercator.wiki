@@ -11,3 +11,6 @@ Software:
 Experiment:
 * [Run an experiment with IoT-lab](https://github.com/openwsn-berkeley/mercator/wiki/Running-An-Experiment-with-the-IoT-lab)
 * [Update motes states and locations](https://github.com/openwsn-berkeley/mercator/wiki/Update-motes-states-and-locations)
+
+Dataset:
+* [Preprocess a dataset](https://github.com/openwsn-berkeley/mercator/wiki/Preprocess-a-dataset)
