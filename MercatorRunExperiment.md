@@ -1,5 +1,12 @@
 The [MercatorRunExperiment application](https://github.com/openwsn-berkeley/mercator/blob/master/code/software/app/mercatorRunExperiment.py) allows to reserve the nodes and run the experiment.
 
+## Prerequisite
+
+Make sure you are authenticated in the IoT-Lab:
+```
+auth-cli -u <your_login>
+```
+
 ## Run the application
 ```
 python mercatorRunExperiment.py <SITENAME> <FIRMWARE>
