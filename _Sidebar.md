@@ -14,3 +14,6 @@ Experiment:
 
 Dataset:
 * [Preprocess a dataset](https://github.com/openwsn-berkeley/mercator/wiki/Preprocess-a-dataset)
+
+Web Application:
+* [Requirements](https://github.com/openwsn-berkeley/mercator/wiki/WebApp_Requirements)
