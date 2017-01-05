@@ -11,20 +11,20 @@ Lets say we want to plot the PDR over the different frequencies for each emitter
 Go to the scripts folder and run the following:
 
 ```
-python pdr_freq.py grenoble 05-43-32-ff-03-d6-c0-68
+python pdr_freq.py grenoble
 ```
 
-The script will read the raw `grenoble.csv` file located in `datasets/raw/` and generate a file called `05-43-32-ff-03-d6-c0-68.csv` under the folder `datasets/processed/grenoble/one_to_many/`
+The script will read the raw `grenoble.csv` file located in `datasets/raw/` and generate a file called `05-43-32-ff-03-d6-c0-68.json` under the folder `datasets/processed/grenoble/one_to_many/`
 
 ### One to one
 Lets say we want to plot the PDR over the different frequencies for each emitter and receiver pair.  
 Go to the scripts folder and run the following:
 
 ```
-python pdr_freq.py grenoble 05-43-32-ff-03-d6-c0-68 -o2o
+python pdr_freq.py grenoble -o2o
 ```
 
-The script will read the raw `grenoble.csv` file located in `datasets/raw/` and generate a file called `05-43-32-ff-03-d6-c0-68.csv` under the folder `datasets/processed/grenoble/one_to_one/`
+The script will read the raw `grenoble.csv` file located in `datasets/raw/` and generate a file called `05-43-32-ff-03-d6-c0-68.json` under the folder `datasets/processed/grenoble/one_to_one/`
 
 ## RSSI over Frequency
 
