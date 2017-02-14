@@ -33,4 +33,5 @@ This script will start a new experiment in the grenoble testbed with the nodes l
 
 # Committing Results
 
-TODO
+Once the experiment is over, transfer it to you local computer (using scp for instance), on the `data` branch, under the folder ``datasets/raw/<the_site_name>/<the_dataset_date>.csv
+Then refer to [committing experiment page](https://github.com/openwsn-berkeley/mercator/wiki/Committing-an-experiment)
