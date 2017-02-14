@@ -17,9 +17,10 @@ Possible uses for this data:
 * etc.
 
 All experiments are run on the [IoT-LAB testbed](https://www.iot-lab.info/). This open testbed comprises 2,728 wireless devices deployed on six sites across France. A RESTful web interface enables a user to remotely reserve a number of devices, reprogram them with custom firmware, and monitor their activity.
+
 ### Navigate the Data ###
 
-A web interface allows you to navigate the data in the repository, at https://openwsn-berkeley.github.io/mercator/. The web interface is based on [d3js](http://d3js.org/), and a published as a set of [GitHub pages](https://pages.github.com/). The source code is of the web interface is in the `gh-pages` branch of this repository.
+A web interface allows you to navigate the data in the repository, at https://openwsn-berkeley.github.io/mercator/. The web interface is based on [Angular2](https://angular.io/) and [d3js](http://d3js.org/), and a published as a set of [GitHub pages](https://pages.github.com/). The source code is of the web interface is in the `www` branch of this repository.
 
 ### Organization ###
 
