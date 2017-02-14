@@ -11,7 +11,7 @@ Still under the `data` branch, go the `datasets/scripts/` directory and run the 
 `python dataset_info.py <site_name> <dataset_date>`
 
 This will generate a json file under the following path:  
-``datasets/processed/<site_name>/<dataset_date>/info.json
+`datasets/processed/<site_name>/<dataset_date>/info.json`
 
 ### Publish the dataset
 
