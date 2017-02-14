@@ -25,12 +25,16 @@ A web interface allows you to navigate the data in the repository, at https://op
 
 The repository is organized as follows:
 
-* `master` branch
-    * `datasets/` contains the datasets, grouped by experiment.
+* `master` branch    
     * `metas/` contains the additional information of the motes (i.e location, availability), grouped by deployment site.
     * `code/` contains the firmware run on the motes, and the scripts to run an experiment.
-* `gh-pages` branch:
+* `data` branch
+    * `datasets/` contains the datasets, grouped by experiment.
+    * `metas/` contains the additional information of the motes (i.e location, availability), grouped by deployment
+* `www` branch
     * source code of the web interface at https://openwsn-berkeley.github.io/mercator/.
+* `gh-pages` branch:
+    * compiled code of the web interface
 
 Navigate into each directory for more detailed information.
 
