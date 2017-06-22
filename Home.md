@@ -20,7 +20,7 @@ All experiments are run on the [IoT-LAB testbed](https://www.iot-lab.info/). Thi
 
 ### Navigate the Data ###
 
-A web interface allows you to navigate the data in the repository, at https://openwsn-berkeley.github.io/mercator/. The web interface is based on [Angular2](https://angular.io/) and [d3js](http://d3js.org/), and a published as a set of [GitHub pages](https://pages.github.com/). The source code is of the web interface is in the `www` branch of this repository.
+A web interface allows you to navigate the data in the repository, at https://openwsn-berkeley.github.io/mercator/. The web interface is based on Google Map and [d3js](http://d3js.org/), and a published as a set of [GitHub pages](https://pages.github.com/).
 
 ### Organization ###
 
@@ -29,15 +29,13 @@ The repository is organized as follows:
 * `master` branch    
     * `metas/` contains the additional information of the motes (i.e location, availability), grouped by deployment site.
     * `code/` contains the firmware run on the motes, and the scripts to run an experiment.
-* `data` branch
-    * `datasets/` contains the datasets, grouped by experiment.
-    * `metas/` contains the additional information of the motes (i.e location, availability), grouped by deployment
-* `www` branch
-    * source code of the web interface at https://openwsn-berkeley.github.io/mercator/.
+* `develop` branch
+    * the copy of the `master` branch on which we test new features before release.
 * `gh-pages` branch:
-    * compiled code of the web interface
-
+    * the code of the web interface
 Navigate into each directory for more detailed information.
+
+A second repository contains the datasets: https://github.com/openwsn-berkeley/mercator_data
 
 ### License ###
 
@@ -95,4 +93,5 @@ Contributors
 * Constanza Perez Garcia
 * Diego Dujovne
 * Manuel Alba
-* [Keoma Brun](http://kbl.netlib.re)
+* [Keoma Brun-Laguna](http://kbl.netlib.re)
+* Pedro Henrique Gomez
