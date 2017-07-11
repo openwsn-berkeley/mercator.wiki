@@ -94,4 +94,4 @@ Contributors
 * Diego Dujovne
 * Manuel Alba
 * [Keoma Brun-Laguna](http://kbl.netlib.re)
-* Pedro Henrique Gomez
+* Pedro Henrique Gomes
