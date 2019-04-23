@@ -16,7 +16,11 @@ This page details how to run an experiment on the IoT-LAB platform, and store th
 
 # Running an Experiment
 
-Note:You should first ssh to the site before doing the following. We are working on a remote access.
+Note: You should first ssh to the site before doing the following. We are working on a remote access.
+
+Run `iotlab-auth` first using your login name for FIT/IoT-LAB and password:
+
+    iotlab-auth -u <login> 
 
 Go into [app folder](https://github.com/openwsn-berkeley/mercator/tree/master/code/software/app) and execute the script:
 
