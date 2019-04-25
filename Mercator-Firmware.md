@@ -53,6 +53,7 @@ Each serial frame starts with a `type` byte, which can have the following value
 | 5     | `TYPE_IND_TXDONE` | mote->PC  | I am done transmitting packets |
 | 6     | `TYPE_REQ_RX`     | PC->mote  | start receiving                |
 | 7     | `TYPE_IND_RX`     | mote->PC  | I received a packet            |
+| 8     | `TYPE_IND_UP`     | mote->PC  | I am up, ready to work         |
 
 ##### Format of a `TYPE_REQ_ST` frame
 
