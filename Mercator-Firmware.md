@@ -46,8 +46,8 @@ Each serial frame starts with a `type` byte, which can have the following value
 
 | value | name              | direction | description                    |
 |-------|-------------------|-----------|--------------------------------|
-| 1     | `TYPE_REQ_ST`     | PC->mote  | what is your state             |
-| 2     | `TYPE_RESP_ST`    | mote->PC  | this is my state               |
+| 1     | `TYPE_REQ_ST`     | PC->mote  | what is your status            |
+| 2     | `TYPE_RESP_ST`    | mote->PC  | this is my status              |
 | 3     | `TYPE_REQ_IDLE`   | PC->mote  | switch off radio               |
 | 4     | `TYPE_REQ_TX`     | PC->mote  | start transmitting             |
 | 5     | `TYPE_IND_TXDONE` | mote->PC  | I am done transmitting packets |
