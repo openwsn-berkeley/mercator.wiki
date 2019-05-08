@@ -88,7 +88,7 @@ The `status` can take one of the following values:
 
 | `type`              | `frequency` | `txpower`     | `transctr` |`txnumpk` | `txifdur` | `txlength` | `txfillbyte` |
 |---------------------|-------------|---------------|------------|----------|-----------|------------|--------------|
-| 1B (`TYPE_REQ_TX`)  | 1B          | 1B _(signed)_ | 1B         | 2B       |  2B       | 1B         | 1B           |
+| 1B (`TYPE_REQ_TX`)  | 1B          | 1B _(signed)_ | 2B         | 2B       |  2B       | 1B         | 1B           |
 
 ##### Format of a `TYPE_IND_TXDONE` frame
 
@@ -100,7 +100,7 @@ The `status` can take one of the following values:
 
 | `type`              | `frequency` | `srcmac` | `transctr` | `txlength` | `txfillbyte` |
 |---------------------|-------------|----------|------------|------------|--------------|
-| 1B (`TYPE_REQ_RX`)  | 1B          | 8B       | 1B         |  1B        | 1B           |
+| 1B (`TYPE_REQ_RX`)  | 1B          | 8B       | 2B         |  1B        | 1B           |
 
 ##### Format of a `TYPE_IND_RX` frame
 
